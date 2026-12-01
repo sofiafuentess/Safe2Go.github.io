@@ -79,7 +79,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         .calc-block-title{font-size:0.78rem;font-weight:700;color:#1E2B35;letter-spacing:0.5px;margin-bottom:0.65rem}
         .calc-grid-2{display:grid;grid-template-columns:1fr 1fr;gap:0.75rem;margin-bottom:1.1rem}
         .calc-field{margin-bottom:1.1rem}
-        .calc-field label.lbl{font-size:0.78rem;font-weight:600;color:#1E2B35;display:block;margin-bottom:4px}
+        .calc-field label.lbl,.calc-grid-2 label.lbl{font-size:0.78rem;font-weight:600;color:#1E2B35;display:block;margin-bottom:4px}
         .calc-input{width:100%;padding:0.65rem;border:1.5px solid #e6e6e6;border-radius:8px;font-size:0.88rem;font-family:'Inter',sans-serif;background:#fff;color:#1E2B35;min-width:0}
         .calc-input:focus{outline:none;border-color:#E84A0C}
         .calc-opts{display:flex;flex-direction:column;gap:0.5rem;margin-bottom:1rem}
@@ -105,7 +105,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         .btn-wsp:disabled{background:#4b5b66;color:rgba(255,255,255,0.5);cursor:not-allowed}
         .calc-legal{font-size:0.72rem;color:rgba(255,255,255,0.5);line-height:1.5;margin-top:0.8rem;text-align:center}
         .calc-legal a{color:#ff9d6e}
-        .calc-hint{font-size:0.75rem;color:#c0392b;margin-top:0.5rem;display:none}
+        .calc-hint{font-size:0.78rem;color:#ffb199;margin-top:0.7rem;display:none;line-height:1.4}
 
         /* STEPS */
         .steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.75rem;max-width:900px;margin:0 auto}
@@ -328,7 +328,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <p class="modal-opt-sub">safe2go.chile@gmail.com</p>
                 </div>
             </a>
-            <a href="https://wa.me/56935706918?text=Hola%20Safe2Go%2C%20quisiera%20obtener%20informaci%C3%B3n%20sobre%20arriendo%20corporativo." target="_blank" class="modal-opt wsp">
+            <a href="https://wa.me/56992381320?text=Hola%20Safe2Go%2C%20quisiera%20obtener%20informaci%C3%B3n%20sobre%20arriendo%20corporativo." target="_blank" rel="noopener" class="modal-opt wsp">
                 <i class="fa-brands fa-whatsapp modal-opt-icon"></i>
                 <div>
                     <p class="modal-opt-title">Contactar v&#237;a WhatsApp</p>
@@ -470,7 +470,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         <div style="display:flex;justify-content:space-between;padding:0.7rem 0;border-bottom:1px solid #f0f0f0"><span style="font-size:0.83rem;color:#888;font-weight:500">Plan satelital</span><span style="font-size:0.83rem;color:#1E2B35;font-weight:600;text-align:right;max-width:55%">SOS ilimitado &middot; Check-ins ilimitados &middot; 10 SMS ($600/msg excedente)</span></div>
                         <div style="display:flex;justify-content:space-between;padding:0.7rem 0;border-bottom:1px solid #f0f0f0"><span style="font-size:0.83rem;color:#888;font-weight:500">Carga al entregar</span><span style="font-size:0.83rem;color:#E84A0C;font-weight:700">100% &mdash; verificado antes del despacho</span></div>
                         <div style="display:flex;justify-content:space-between;padding:0.7rem 0;border-bottom:1px solid #f0f0f0"><span style="font-size:0.83rem;color:#888;font-weight:500">Devoluci&#243;n</span><span style="font-size:0.83rem;color:#1E2B35;font-weight:600;text-align:right;max-width:55%">Etiqueta Blue Express prepagada incluida en el kit</span></div>
-                        <div style="display:flex;justify-content:space-between;padding:0.7rem 0;border-bottom:1px solid #f0f0f0"><span style="font-size:0.83rem;color:#888;font-weight:500">Garant&#237;a</span><span style="font-size:0.83rem;color:#1E2B35;font-weight:600">$100.000 &middot; reembolsable</span></div>
+                        <div style="display:flex;justify-content:space-between;padding:0.7rem 0;border-bottom:1px solid #f0f0f0"><span style="font-size:0.83rem;color:#888;font-weight:500">Garant&#237;a</span><span style="font-size:0.83rem;color:#1E2B35;font-weight:600;text-align:right;max-width:55%">$100.000 reembolsable &middot; link de pago por correo</span></div>
                         <div style="display:flex;justify-content:space-between;padding:0.7rem 0"><span style="font-size:0.83rem;color:#888;font-weight:500">App vinculada</span><span style="font-size:0.83rem;color:#1E2B35;font-weight:600">Garmin Explore&trade; &middot; iOS y Android</span></div>
                     </div>
                     <div style="margin-top:1.25rem;display:flex;gap:0.75rem">
@@ -657,11 +657,11 @@ function showTab(tab) {
             <p class="calc-block-title">&#128197; FECHAS</p>
             <div class="calc-grid-2">
                 <div>
-                    <label class="lbl" for="calc-start" style="font-size:0.78rem;font-weight:600;color:#1E2B35;display:block;margin-bottom:4px">Fecha de retiro *</label>
+                    <label class="lbl" for="calc-start">Fecha de retiro *</label>
                     <input type="date" id="calc-start" class="calc-input" oninput="calcular()">
                 </div>
                 <div>
-                    <label class="lbl" for="calc-end" style="font-size:0.78rem;font-weight:600;color:#1E2B35;display:block;margin-bottom:4px">Fecha de devoluci&#243;n *</label>
+                    <label class="lbl" for="calc-end">Fecha de devoluci&#243;n *</label>
                     <input type="date" id="calc-end" class="calc-input" oninput="calcular()">
                 </div>
             </div>
@@ -684,7 +684,7 @@ function showTab(tab) {
 
             <div id="calc-region-box" style="display:none">
                 <div class="calc-field">
-                    <label class="lbl" for="calc-region" style="font-size:0.78rem;font-weight:600;color:#1E2B35;display:block;margin-bottom:4px">Regi&#243;n de destino *</label>
+                    <label class="lbl" for="calc-region">Regi&#243;n de destino *</label>
                     <select id="calc-region" class="calc-input" onchange="calcular()">
                         <option value="">&#8212; Selecciona tu regi&#243;n &#8212;</option>
                         <optgroup label="Zona RM"><option value="RM">Regi&#243;n Metropolitana</option></optgroup>
@@ -696,19 +696,17 @@ function showTab(tab) {
                         </optgroup>
                     </select>
                 </div>
-                <div class="calc-field">
-                    <label class="lbl" for="calc-comuna" style="font-size:0.78rem;font-weight:600;color:#1E2B35;display:block;margin-bottom:4px">Comuna (opcional)</label>
-                    <input type="text" id="calc-comuna" class="calc-input" placeholder="Ej: Providencia" oninput="calcular()">
-                </div>
             </div>
 
+            <p class="calc-block-title">&#128100; TUS DATOS</p>
             <div class="calc-field">
-                <label class="lbl" for="calc-nombre" style="font-size:0.78rem;font-weight:600;color:#1E2B35;display:block;margin-bottom:4px">Tu nombre (opcional)</label>
-                <input type="text" id="calc-nombre" class="calc-input" placeholder="Nombre y apellido" oninput="calcular()">
+                <label class="lbl" for="calc-nombre">Nombre y apellido *</label>
+                <input type="text" id="calc-nombre" class="calc-input" placeholder="Nombre y apellido" autocomplete="name" oninput="calcular()">
             </div>
             <div class="calc-field">
-                <label class="lbl" for="calc-destino" style="font-size:0.78rem;font-weight:600;color:#1E2B35;display:block;margin-bottom:4px">Destino o ruta (opcional)</label>
-                <input type="text" id="calc-destino" class="calc-input" placeholder="Ej: Torres del Paine, Cerro El Plomo..." oninput="calcular()">
+                <label class="lbl" for="calc-email">Correo electr&#243;nico *</label>
+                <input type="email" id="calc-email" class="calc-input" placeholder="correo@ejemplo.com" autocomplete="email" oninput="calcular()">
+                <p style="font-size:0.72rem;color:#888;margin-top:4px;line-height:1.4">Aqu&#237; te enviaremos el link de pago de la garant&#237;a.</p>
             </div>
 
             <div class="calc-convenio">
@@ -717,7 +715,7 @@ function showTab(tab) {
                     <div><span style="font-size:0.82rem;font-weight:600;color:#1E2B35">Soy socio/a de un club u organismo con convenio Safe2Go</span><p style="font-size:0.75rem;color:#888;margin:2px 0 0">En caso de estar en n&#243;mina, la garant&#237;a no ser&#225; requerida.</p></div>
                 </label>
                 <div id="calc-club-box" style="display:none;margin-top:0.75rem">
-                    <label class="lbl" for="calc-club" style="font-size:0.75rem;font-weight:600;color:#1E2B35;display:block;margin-bottom:3px">Club u organismo</label>
+                    <label class="lbl" for="calc-club" style="font-size:0.75rem">Club u organismo</label>
                     <input type="text" id="calc-club" class="calc-input" placeholder="Ej: RAMUCH, Club Alem&#225;n Andino..." oninput="calcular()">
                 </div>
             </div>
@@ -737,7 +735,7 @@ function showTab(tab) {
             </div>
             <p class="calc-hint" id="calc-hint"></p>
             <button type="button" class="btn-wsp" id="btn-wsp" disabled onclick="reservarPorWhatsapp()"><i class="fa-brands fa-whatsapp"></i> Reservar por WhatsApp</button>
-            <p class="calc-legal">Al enviar tu reserva aceptas los <a href="https://drive.google.com/file/d/1OJlIHudFYjwCb7YuSRJfyWXsMJH6CBkp/view?usp=sharing" target="_blank" rel="noopener">T&#233;rminos y Condiciones</a>. Te confirmaremos disponibilidad y formas de pago por WhatsApp.</p>
+            <p class="calc-legal">Al enviar tu reserva aceptas los <a href="https://drive.google.com/file/d/1OJlIHudFYjwCb7YuSRJfyWXsMJH6CBkp/view?usp=sharing" target="_blank" rel="noopener">T&#233;rminos y Condiciones</a>. Te confirmaremos disponibilidad por WhatsApp y te enviaremos el link de pago de la garant&#237;a por correo.</p>
         </div>
     </div>
 </section>
@@ -754,7 +752,7 @@ function showTab(tab) {
 
         <details class="faq-item">
             <summary class="faq-q">&#191;C&#243;mo reservo mi equipo?</summary>
-            <p class="faq-a">Usa la calculadora de esta p&#225;gina: elige tus fechas y modalidad de entrega, y presiona &laquo;Reservar por WhatsApp&raquo;. Te llegar&#225; a nosotros un mensaje con tu cotizaci&#243;n y te confirmamos disponibilidad y formas de pago por ah&#237;.</p>
+            <p class="faq-a">Usa la calculadora de esta p&#225;gina: elige tus fechas y modalidad de entrega, completa tu nombre y correo, y presiona &laquo;Reservar por WhatsApp&raquo;. Te confirmamos disponibilidad por WhatsApp y te enviamos por correo el link de pago de la garant&#237;a.</p>
         </details>
 
         <details class="faq-item">
@@ -764,7 +762,7 @@ function showTab(tab) {
 
         <details class="faq-item">
             <summary class="faq-q">&#191;C&#243;mo funciona el dep&#243;sito de seguridad?</summary>
-            <p class="faq-a">Al confirmar tu reserva se solicita una garant&#237;a de $100.000, y te indicamos c&#243;mo hacerla por WhatsApp. Es reembolsable: se libera en 3&#8211;5 d&#237;as h&#225;biles al devolver el equipo en buenas condiciones. Cubre excedentes de mensajer&#237;a y da&#241;os menores.</p>
+            <p class="faq-a">Al confirmar tu reserva te enviamos por correo un link de pago Transbank para la garant&#237;a de $100.000. Es reembolsable: se libera en 3&#8211;5 d&#237;as h&#225;biles al devolver el equipo en buenas condiciones. Cubre excedentes de mensajer&#237;a y da&#241;os menores.</p>
         </details>
 
         <details class="faq-item">
@@ -848,7 +846,7 @@ function showTab(tab) {
 
 <script>
 // =====================================================
-// CONFIGURACIÓN — cambia aquí el número que recibe las reservas
+// CONFIGURACIÓN — número que recibe las reservas
 // (formato internacional, sin + ni espacios)
 // =====================================================
 var WHATSAPP_NUMBER = '56992381320';
@@ -888,22 +886,31 @@ function entregaActual() {
   return document.querySelector('input[name="calc-entrega"]:checked').value;
 }
 
+function emailValido(v) {
+  return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+}
+
 function cambiarEntrega() {
   var v = entregaActual();
   ['oficina', 'domicilio', 'puntoBX'].forEach(function (k) {
     $('copt-' + k).classList.toggle('active', k === v);
   });
   $('calc-region-box').style.display = (v === 'oficina') ? 'none' : 'block';
-  if (v === 'oficina') {
-    $('calc-region').value = '';
-    $('calc-comuna').value = '';
-  }
+  if (v === 'oficina') $('calc-region').value = '';
   calcular();
 }
 
 function toggleConvenio() {
   $('calc-club-box').style.display = $('calc-convenio').checked ? 'block' : 'none';
   calcular();
+}
+
+function mostrarSinResultado(msg) {
+  $('calc-empty').style.display = 'block';
+  $('calc-result').style.display = 'none';
+  var hint = $('calc-hint');
+  if (msg) { hint.textContent = msg; hint.style.display = 'block'; }
+  $('btn-wsp').disabled = true;
 }
 
 function calcular() {
@@ -913,13 +920,15 @@ function calcular() {
   var zona = $('calc-region').value;
   var regionSel = $('calc-region');
   var regionNombre = regionSel.selectedIndex > 0 ? regionSel.options[regionSel.selectedIndex].text : '';
+  var nombre = $('calc-nombre').value.trim();
+  var email = $('calc-email').value.trim();
   var hint = $('calc-hint');
   var btn = $('btn-wsp');
 
   hint.style.display = 'none';
   estado = null;
 
-  // Fechas
+  // Límites de fechas
   var hoy = fechaLocalISO(new Date());
   $('calc-start').min = hoy;
   if (s) {
@@ -930,41 +939,28 @@ function calcular() {
     $('calc-end').min = hoy;
   }
 
-  if (!s || !e) {
-    $('calc-empty').style.display = 'block';
-    $('calc-result').style.display = 'none';
-    btn.disabled = true;
-    return;
-  }
+  if (!s || !e) { mostrarSinResultado(''); return; }
 
   var d1 = new Date(s + 'T00:00:00');
   var d2 = new Date(e + 'T00:00:00');
 
   if (d1 < new Date(hoy + 'T00:00:00')) {
-    $('calc-empty').style.display = 'block';
-    $('calc-result').style.display = 'none';
-    hint.textContent = 'La fecha de retiro no puede ser anterior a hoy.';
-    hint.style.display = 'block';
-    btn.disabled = true;
+    mostrarSinResultado('La fecha de retiro no puede ser anterior a hoy.');
     return;
   }
   if (d2 <= d1) {
-    $('calc-empty').style.display = 'block';
-    $('calc-result').style.display = 'none';
-    hint.textContent = 'La devolución debe ser posterior al retiro.';
-    hint.style.display = 'block';
-    btn.disabled = true;
+    mostrarSinResultado('La devolución debe ser posterior al retiro.');
     return;
   }
 
   var dias = Math.round((d2 - d1) / 86400000);
   var arriendo, tramoId, tramoLbl;
 
-  if (dias === 1)       { arriendo = 12990;        tramoId = 'T1'; tramoLbl = 'T1 — EXPRESS'; }
-  else if (dias === 2)  { arriendo = 19990;        tramoId = 'T2'; tramoLbl = 'T2 — ESCAPADA'; }
-  else if (dias === 3)  { arriendo = 26990;        tramoId = 'T3'; tramoLbl = 'T3 — AVENTURA'; }
-  else if (dias <= 10)  { arriendo = dias * 6990;  tramoId = 'T4'; tramoLbl = 'T4 — AVENTURA MEDIA ($6.990/día)'; }
-  else                  { arriendo = dias * 5990;  tramoId = 'T5'; tramoLbl = 'T5 — EXPEDICIÓN EXTREMA ($5.990/día)'; }
+  if (dias === 1)       { arriendo = 12990;       tramoId = 'T1'; tramoLbl = 'T1 — EXPRESS'; }
+  else if (dias === 2)  { arriendo = 19990;       tramoId = 'T2'; tramoLbl = 'T2 — ESCAPADA'; }
+  else if (dias === 3)  { arriendo = 26990;       tramoId = 'T3'; tramoLbl = 'T3 — AVENTURA'; }
+  else if (dias <= 10)  { arriendo = dias * 6990; tramoId = 'T4'; tramoLbl = 'T4 — AVENTURA MEDIA ($6.990/día)'; }
+  else                  { arriendo = dias * 5990; tramoId = 'T5'; tramoLbl = 'T5 — EXPEDICIÓN EXTREMA ($5.990/día)'; }
 
   // Despacho
   var despacho = 0;
@@ -997,19 +993,25 @@ function calcular() {
 
   $('calc-garantia').innerHTML = esConvenio
     ? '<strong>Garantía:</strong> sujeta a verificación de tu convenio (si estás en nómina, no se requiere).'
-    : '<strong>Garantía reembolsable: ' + formatCLP(GARANTIA) + '</strong> (no incluida en el total). Se libera al devolver el equipo en buenas condiciones.';
+    : '<strong>Garantía reembolsable: ' + formatCLP(GARANTIA) + '</strong> (no incluida en el total). Te enviamos el link de pago Transbank por correo. Se libera al devolver el equipo en buenas condiciones.';
 
+  // Validaciones previas a habilitar el botón
   if (!despachoOk) {
     hint.textContent = 'Selecciona tu región para calcular el despacho.';
     hint.style.display = 'block';
     btn.disabled = true;
     return;
   }
+  if (!nombre || !emailValido(email)) {
+    hint.textContent = 'Completa tu nombre y un correo válido para enviar la reserva.';
+    hint.style.display = 'block';
+    btn.disabled = true;
+    return;
+  }
 
   estado = {
-    inicio: s, fin: e, dias: dias, tramoId: tramoId,
-    arriendo: arriendo, despacho: despacho, total: total,
-    entrega: entrega, regionNombre: regionNombre
+    inicio: s, fin: e, dias: dias,
+    entrega: entrega, nombre: nombre, email: email
   };
   btn.disabled = false;
 }
@@ -1017,40 +1019,25 @@ function calcular() {
 function reservarPorWhatsapp() {
   if (!estado) return;
 
-  var nombre  = $('calc-nombre').value.trim();
-  var destino = $('calc-destino').value.trim();
-  var comuna  = $('calc-comuna').value.trim();
-  var esConvenio = $('calc-convenio').checked;
-  var club = $('calc-club').value.trim();
-
-  var entregaTxt;
-  if (estado.entrega === 'oficina') {
-    entregaTxt = 'Retiro en oficina Santiago (gratis)';
-  } else {
-    entregaTxt = (estado.entrega === 'domicilio' ? 'Despacho a domicilio' : 'Punto Blue Express') +
-                 ' · ' + estado.regionNombre + (comuna ? ', ' + comuna : '') +
-                 ' (' + formatCLP(estado.despacho) + ')';
-  }
+  var entregaTxt = {
+    oficina:   'Retiro en oficina Santiago',
+    domicilio: 'Despacho a domicilio',
+    puntoBX:   'Punto Blue Express'
+  }[estado.entrega];
 
   var lineas = [
-    'Hola Safe2Go, quiero reservar un Garmin inReach Mini 2.',
-    ''
+    'Hola Safe2Go, quiero reservar un equipo.',
+    '',
+    'Nombre: ' + estado.nombre,
+    'Correo: ' + estado.email,
+    'Días: ' + estado.dias + ' (' + fechaBonita(estado.inicio) + ' al ' + fechaBonita(estado.fin) + ')',
+    'Entrega: ' + entregaTxt
   ];
-  if (nombre)  lineas.push('Nombre: ' + nombre);
-  if (destino) lineas.push('Destino/ruta: ' + destino);
-  lineas.push('Retiro: ' + fechaBonita(estado.inicio));
-  lineas.push('Devolución: ' + fechaBonita(estado.fin));
-  lineas.push('Días: ' + estado.dias + ' (' + estado.tramoId + ')');
-  lineas.push('Entrega: ' + entregaTxt);
-  lineas.push('');
-  lineas.push('Arriendo: ' + formatCLP(estado.arriendo));
-  lineas.push('Despacho: ' + (estado.entrega === 'oficina' ? 'Gratis' : formatCLP(estado.despacho)));
-  lineas.push('TOTAL ESTIMADO: ' + formatCLP(estado.total));
-  lineas.push(esConvenio
-    ? 'Socio de convenio: ' + (club || 'sí') + ' (garantía sujeta a verificación)'
-    : 'Garantía reembolsable: ' + formatCLP(GARANTIA));
-  lineas.push('');
-  lineas.push('¿Me confirman disponibilidad?');
+
+  if ($('calc-convenio').checked) {
+    var club = $('calc-club').value.trim();
+    lineas.push('Convenio: ' + (club || 'sí'));
+  }
 
   var url = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(lineas.join('\n'));
   window.open(url, '_blank', 'noopener');
