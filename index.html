@@ -575,7 +575,7 @@ function showTab(tab) {
     </div>
 </section>
 
-<!-- PLANES FLEXIBLES -->
+<!-- PLANES FLEXIBLES (MODELO 2.0) -->
 <section class="section" id="planes">
     <p class="section-title">PLANES FLEXIBLES</p>
     <p class="section-sub">Tarifas din&#225;micas que se ajustan exactamente a la duraci&#243;n de tu expedici&#243;n.</p>
@@ -599,12 +599,12 @@ function showTab(tab) {
         <div class="pricing-row">
             <div><p class="p-name">Aventura Media</p><p class="p-desc">Traves&#237;as largas, Patagonia.</p></div>
             <div class="p-days">4&#8211;10 d&#237;as</div>
-            <div class="p-price"><span class="amount">$6.990</span><span class="label">/ por d&#237;a</span></div>
+            <div class="p-price"><span class="amount">$7.990</span><span class="label">/ por d&#237;a</span></div>
         </div>
         <div class="pricing-row">
             <div><p class="p-name">Expedici&#243;n Extrema</p><p class="p-desc">Alta monta&#241;a o viajes remotos prolongados.</p></div>
             <div class="p-days">11+ d&#237;as</div>
-            <div class="p-price"><span class="amount">$5.990</span><span class="label">/ por d&#237;a</span></div>
+            <div class="p-price"><span class="amount">$6.990</span><span class="label">/ por d&#237;a</span></div>
         </div>
     </div>
     <p class="pricing-note">Los valores no incluyen garant&#237;a reembolsable de $100.000.</p>
@@ -852,6 +852,14 @@ function showTab(tab) {
 var WHATSAPP_NUMBER = '56992381320';
 var GARANTIA = 100000;
 
+// =====================================================
+// MODELO 2.0 — TARIFAS DE ARRIENDO
+// 1 día: $12.990 | 2 días: $19.990 | 3 días: $26.990 (totales fijos)
+// 4 a 10 días: $7.990 por día | 11 o más días: $6.990 por día
+// =====================================================
+var TARIFA_DIA_T4 = 7990;
+var TARIFA_DIA_T5 = 6990;
+
 var TARIFAS_BX = {
   RM:      { domicilio: 6990,  puntoBX: 5990 },
   Centro:  { domicilio: 9990,  puntoBX: 8990 },
@@ -956,11 +964,11 @@ function calcular() {
   var dias = Math.round((d2 - d1) / 86400000);
   var arriendo, tramoId, tramoLbl;
 
-  if (dias === 1)       { arriendo = 12990;       tramoId = 'T1'; tramoLbl = 'T1 — EXPRESS'; }
-  else if (dias === 2)  { arriendo = 19990;       tramoId = 'T2'; tramoLbl = 'T2 — ESCAPADA'; }
-  else if (dias === 3)  { arriendo = 26990;       tramoId = 'T3'; tramoLbl = 'T3 — AVENTURA'; }
-  else if (dias <= 10)  { arriendo = dias * 6990; tramoId = 'T4'; tramoLbl = 'T4 — AVENTURA MEDIA ($6.990/día)'; }
-  else                  { arriendo = dias * 5990; tramoId = 'T5'; tramoLbl = 'T5 — EXPEDICIÓN EXTREMA ($5.990/día)'; }
+  if (dias === 1)       { arriendo = 12990;                  tramoId = 'T1'; tramoLbl = 'T1 — EXPRESS'; }
+  else if (dias === 2)  { arriendo = 19990;                  tramoId = 'T2'; tramoLbl = 'T2 — ESCAPADA'; }
+  else if (dias === 3)  { arriendo = 26990;                  tramoId = 'T3'; tramoLbl = 'T3 — AVENTURA'; }
+  else if (dias <= 10)  { arriendo = dias * TARIFA_DIA_T4;   tramoId = 'T4'; tramoLbl = 'T4 — AVENTURA MEDIA (' + formatCLP(TARIFA_DIA_T4) + '/día)'; }
+  else                  { arriendo = dias * TARIFA_DIA_T5;   tramoId = 'T5'; tramoLbl = 'T5 — EXPEDICIÓN EXTREMA (' + formatCLP(TARIFA_DIA_T5) + '/día)'; }
 
   // Despacho
   var despacho = 0;
